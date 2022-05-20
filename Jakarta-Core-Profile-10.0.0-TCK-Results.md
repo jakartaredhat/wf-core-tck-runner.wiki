@@ -11,7 +11,7 @@ http://download.eclipse.org/jakartaee/dependency-injection/1.0/jakarta.inject-tc
 - [x] Public URL of TCK Results Summary+
 https://github.com/jakartaredhat/wf-core-tck-runner/wiki/Jakarta-Core-Profile-10.0.0-TCK-Results
 - [x] Java runtime used to run the implementation+
-OpenJDK Runtime Environment (AdoptOpenJDK)(build 1.8.0_212-b03)
+Oracle JDK (11.0.13)
 - [x] Summary of the information for the certification environment, operating system, cloud,+
 iMacPro, OSX 12.3
 - [x] By checking this box I acknowledge that I accept the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
