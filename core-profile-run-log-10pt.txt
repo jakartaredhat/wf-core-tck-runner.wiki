@@ -62769,3 +62769,65 @@ INFO: Test archive built [info: org.jboss.cdi.tck.tests.beanContainer.BeanContai
 [INFO] Total time:  31:53 min
 [INFO] Finished at: 2022-05-19T00:54:48-05:00
 [INFO] ------------------------------------------------------------------------
+└> cd core-tck
+✏️ [starksm@Scotts-iMacPro#11163]-(core-tck)
+└> mvn verify 
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------< org.wildfly.tck:core-profile-tck-runner >---------------
+[INFO] Building WildFly Jakarta Core Profile TCK Runner 1.0.0-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-enforcer-plugin:1.4.1:enforce (enforce-jboss-home-is-set) @ core-profile-tck-runner ---
+[INFO] 
+[INFO] --- maven-resources-plugin:3.2.0:resources (default-resources) @ core-profile-tck-runner ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] skip non existing resourceDirectory /private/tmp/X/core-profile-tck-10.0.0/examples/wf-core-tck-runner/core-tck/src/main/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ core-profile-tck-runner ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- maven-resources-plugin:3.2.0:testResources (default-testResources) @ core-profile-tck-runner ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 2 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:testCompile (default-testCompile) @ core-profile-tck-runner ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 1 source file to /private/tmp/X/core-profile-tck-10.0.0/examples/wf-core-tck-runner/core-tck/target/test-classes
+[INFO] 
+[INFO] --- maven-surefire-plugin:3.0.0-M5:test (default-test) @ core-profile-tck-runner ---
+[INFO] 
+[INFO] --- maven-jar-plugin:3.2.0:jar (default-jar) @ core-profile-tck-runner ---
+[WARNING] JAR will be empty - no content was marked for inclusion!
+[INFO] Building jar: /private/tmp/X/core-profile-tck-10.0.0/examples/wf-core-tck-runner/core-tck/target/core-profile-tck-runner-1.0.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- maven-failsafe-plugin:3.0.0-M6:integration-test (verify) @ core-profile-tck-runner ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ee.jakarta.tck.core.rest.jsonb.cdi.CustomJsonbSerializationIT
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.562 s - in ee.jakarta.tck.core.rest.jsonb.cdi.CustomJsonbSerializationIT
+[INFO] Running ee.jakarta.tck.core.rest.context.app.ApplicationContextIT
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.992 s - in ee.jakarta.tck.core.rest.context.app.ApplicationContextIT
+[INFO] Running ee.jakarta.tck.core.json.ApplicationJsonpIT
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.263 s - in ee.jakarta.tck.core.json.ApplicationJsonpIT
+[INFO] Running ee.jakarta.tck.core.jsonb.JsonbApplicationIT
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.978 s - in ee.jakarta.tck.core.jsonb.JsonbApplicationIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- maven-failsafe-plugin:3.0.0-M6:verify (verify) @ core-profile-tck-runner ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  36.034 s
+[INFO] Finished at: 2022-05-20T01:27:52-05:00
+[INFO] ------------------------------------------------------------------------
+
