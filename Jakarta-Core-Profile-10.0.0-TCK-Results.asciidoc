@@ -16,3 +16,7 @@ OpenJDK Runtime Environment (AdoptOpenJDK)(build 1.8.0_212-b03)
 iMacPro, OSX 12.3
 - [*] By checking this box I acknowledge that I accept the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
 - [*] By checking this box I attest that all TCK requirements have been met, including any compatibility rules.
+
+## Jakarta Core Profile TCK Results
+
+### Full run console log
