@@ -19,6 +19,30 @@ iMacPro, OSX 12.3
 
 ## Jakarta Core Profile TCK Results
 
+### Core Profile Summary
+
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0
+
+### JSON-P Summary
+
+Tests run: 179, Failures: 0, Errors: 0, Skipped: 0
+
+### JSON-B Summary
+
+Tests run: 295, Failures: 0, Errors: 0, Skipped: 5
+
+### Dependency Injection Summary
+
+Tests run: 50, Failures: 0, Errors: 0, Skipped: 0
+
+### JAX-RS Summary
+
+Tests run: 2709, Failures: 0, Errors: 0, Skipped: 59
+
+### CDI Summary
+
+Tests run: 1262, Failures: 0, Errors: 0, Skipped: 0
+
 ### Full run console log
 * [[Full TCK Console Output|core-profile-run-log-10pt.txt]]
 
