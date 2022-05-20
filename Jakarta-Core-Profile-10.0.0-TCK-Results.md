@@ -20,5 +20,5 @@ iMacPro, OSX 12.3
 ## Jakarta Core Profile TCK Results
 
 ### Full run console log
-* [[Full TCK Console Output|core-profile-run-log-10pt.txt]]
+* [[Full TCK Console Output|core-profile-run-log-10pt.asciidoc]]
 
