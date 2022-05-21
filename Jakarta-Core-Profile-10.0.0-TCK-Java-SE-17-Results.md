@@ -29,7 +29,7 @@ Tests run: 179, Failures: 0, Errors: 0, Skipped: 0
 
 ### JSON-B Summary
 
-Tests run: 295, Failures: 1, Errors: 0, Skipped: 5
+Tests run: 295, Failures: 1, Errors: 0, Skipped: 5<br>
 (Note: failure is due to challenged test; https://github.com/eclipse-ee4j/jsonb-api/issues/330)
 
 ### Dependency Injection Summary
