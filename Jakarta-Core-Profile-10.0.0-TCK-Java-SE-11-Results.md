@@ -44,5 +44,5 @@ Tests run: 2709, Failures: 0, Errors: 0, Skipped: 59
 Tests run: 1262, Failures: 0, Errors: 0, Skipped: 0
 
 ### Full run console log
-* [[Full TCK Console Output|core-profile-run-log-10pt.txt]]
+* [[Full TCK Console Output|core-profile-run-log-11.txt]]
 
