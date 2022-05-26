@@ -1,16 +1,16 @@
 ## Compatibility Certification Information
 
-- [x] Organization Name ("Organization") and, if applicable, URL
+- [x] Organization Name ("Organization") and, if applicable, URL<br>
   Red Hat, Inc., http://redhat.com
-- [x] Product Name, Version and download URL (if applicable)
+- [x] Product Name, Version and download URL (if applicable)<br>
 WildFly 27.0.0.Alpha1, https://github.com/wildfly/wildfly/releases/download/27.0.0.Alpha1/wildfly-preview-27.0.0.Alpha1.zip
-- [x] Specification Name, Version and download URL
+- [x] Specification Name, Version and download URL<br>
  Jakarta Core Profile 10.0
-- [x] TCK Version, digital SHA-256l fingerprint and download URL
+- [x] TCK Version, digital SHA-256l fingerprint and download URL<br>
 https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-core-profile-tck-10.0.0-dist.zip, 5694547b97a6620a9c7b88e2c6c2197f5967b99fb2d98cf8f89b65e96a65d4d9
-- [x] Public URL of TCK Results Summary
+- [x] Public URL of TCK Results Summary<br>
 https://github.com/jakartaredhat/wf-core-tck-runner/wiki/Jakarta-Core-Profile-10.0.0-TCK-Results
-- [x] Java runtime used to run the implementation+
+- [x] Java runtime used to run the implementation<br>
 OpenJDK Runtime Environment Temurin-17.0.3+7 (build 17.0.3+7)
 - [x] Summary of the information for the certification environment, operating system, cloud,
 iMacPro, OSX 12.3
