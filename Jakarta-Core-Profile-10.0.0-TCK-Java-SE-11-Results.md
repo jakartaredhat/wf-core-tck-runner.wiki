@@ -1,18 +1,18 @@
 ## Compatibility Certification Information
 
-- [x] Organization Name ("Organization") and, if applicable, URL+
+- [x] Organization Name ("Organization") and, if applicable, URL
   Red Hat, Inc., http://redhat.com
-- [x] Product Name, Version and download URL (if applicable)+
+- [x] Product Name, Version and download URL (if applicable)
 WildFly 27.0.0.Alpha1, https://github.com/wildfly/wildfly/releases/download/27.0.0.Alpha1/wildfly-preview-27.0.0.Alpha1.zip
-- [x] Specification Name, Version and download URL+
+- [x] Specification Name, Version and download URL
  Jakarta Core Profile 10.0
-- [x] TCK Version, digital SHA-256l fingerprint and download URL+
-https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-core-profile-tck-10.0.0-dist.zip, 5e7998c2506dc556b8da4e2cb06f2add4e7f6bd3fff1c4500775d7f930b362e2
-- [x] Public URL of TCK Results Summary+
+- [x] TCK Version, digital SHA-256l fingerprint and download URL
+https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-core-profile-tck-10.0.0-dist.zip, 5694547b97a6620a9c7b88e2c6c2197f5967b99fb2d98cf8f89b65e96a65d4d9
+- [x] Public URL of TCK Results Summary
 https://github.com/jakartaredhat/wf-core-tck-runner/wiki/Jakarta-Core-Profile-10.0.0-TCK-Results
-- [x] Java runtime used to run the implementation+
+- [x] Java runtime used to run the implementation
 OpenJDK Runtime Environment Temurin-11.0.13+8 (build 11.0.13+8)
-- [x] Summary of the information for the certification environment, operating system, cloud,+
+- [x] Summary of the information for the certification environment, operating system, cloud,
 iMacPro, OSX 12.3
 - [x] By checking this box I acknowledge that I accept the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
 - [x] By checking this box I attest that all TCK requirements have been met, including any compatibility rules.
