@@ -7,7 +7,7 @@ WildFly 27.0.0.Alpha1, https://github.com/wildfly/wildfly/releases/download/27.0
 - [x] Specification Name, Version and download URL<br>
  Jakarta Core Profile 10.0
 - [x] TCK Version, digital SHA-256l fingerprint and download URL<br>
-https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-core-profile-tck-10.0.0-dist.zip, 5694547b97a6620a9c7b88e2c6c2197f5967b99fb2d98cf8f89b65e96a65d4d9
+https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-core-profile-tck-10.0.0-dist.zip, 1ee5d97e638574a80442ccb70409b31a4ff18988b21e788f5da0c0e5241ac44a
 - [x] Public URL of TCK Results Summary<br>
 https://github.com/jakartaredhat/wf-core-tck-runner/wiki/Jakarta-Core-Profile-10.0.0-TCK-Results
 - [x] Java runtime used to run the implementation<br>
