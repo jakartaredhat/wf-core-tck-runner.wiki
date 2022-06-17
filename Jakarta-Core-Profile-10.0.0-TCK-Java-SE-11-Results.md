@@ -13,7 +13,7 @@ https://github.com/jakartaredhat/wf-core-tck-runner/wiki/Jakarta-Core-Profile-10
 - [x] Java runtime used to run the implementation<br>
 OpenJDK Runtime Environment Temurin-11.0.13+8 (build 11.0.13+8)
 - [x] Summary of the information for the certification environment, operating system, cloud,<br>
-Linux basic-0mtxq 5.14.14-200.fc34.x86_64 #1 SMP Wed Oct 20 16:15:12 UTC 2021 x86_64 GNU/Linux
+Linux basic-k3x30 5.14.14-200.fc34.x86_64 #1 SMP Wed Oct 20 16:15:12 UTC 2021 x86_64 GNU/Linux
 - [x] By checking this box I acknowledge that I accept the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
 - [x] By checking this box I attest that all TCK requirements have been met, including any compatibility rules.
 
