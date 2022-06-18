@@ -45,4 +45,4 @@ Tests run: 1263, Failures: 0, Errors: 0, Skipped: 0
 
 ### Full run console log
 * [[Full TCK Console Output|core-profile-run-log-11.txt]]
-
+* [[TEST-TestSuite.xml|CDI-11-TestSuite.xml]]
