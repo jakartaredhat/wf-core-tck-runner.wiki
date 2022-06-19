@@ -7,7 +7,7 @@ WildFly 27.0.0.Alpha1, https://github.com/wildfly/wildfly/releases/download/27.0
 - [x] Specification Name, Version and download URL<br>
  Jakarta Core Profile 10.0
 - [x] TCK Version, digital SHA-256l fingerprint and download URL<br>
-https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-core-profile-tck-10.0.0-dist.zip, 311506cb66a76344259baf08d7cc9166a11fde767c9e6d9a1eab515edbf23a10
+https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-core-profile-tck-10.0.0-dist.zip, 8d4ca4288916dce92f96bd652e8e52f004c6f04f04703737f4f60c6979383c0d
 - [x] Public URL of TCK Results Summary<br>
 https://github.com/jakartaredhat/wf-core-tck-runner/wiki/Jakarta-Core-Profile-10.0.0-TCK-Results
 - [x] Java runtime used to run the implementation<br>
@@ -18,10 +18,6 @@ Linux basic-k3x30 5.14.14-200.fc34.x86_64 #1 SMP Wed Oct 20 16:15:12 UTC 2021 x8
 - [x] By checking this box I attest that all TCK requirements have been met, including any compatibility rules.
 
 ## Jakarta Core Profile TCK Results
-
-### Core Profile Summary
-
-Tests run: 13, Failures: 0, Errors: 0, Skipped: 0
 
 ### JSON-P Summary
 
@@ -41,8 +37,17 @@ Tests run: 2709, Failures: 0, Errors: 0, Skipped: 59
 
 ### CDI Summary
 
-Tests run: 1263, Failures: 0, Errors: 0, Skipped: 0
+Tests run: 725, Failures: 0, Errors: 0, Skipped: 0
+
+### CDI Lang Model Summary
+
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+
+### Core Profile Summary
+
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0
 
 ### Full run console log
 * [[Full TCK Console Output|core-profile-run-log-11.txt]]
 * [[TEST-TestSuite.xml|CDI-11-TestSuite.xml]]
+* [[CDI Lite Test Info|cdi-lite-tck-info.log]]
