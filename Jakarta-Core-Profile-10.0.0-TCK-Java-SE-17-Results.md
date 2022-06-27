@@ -7,7 +7,7 @@ WildFly 27.0.0.Alpha1, https://github.com/wildfly/wildfly/releases/download/27.0
 - [x] Specification Name, Version and download URL<br>
  Jakarta Core Profile 10.0
 - [x] TCK Version, digital SHA-256l fingerprint and download URL<br>
-https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-core-profile-tck-10.0.0-dist.zip, 8d4ca4288916dce92f96bd652e8e52f004c6f04f04703737f4f60c6979383c0d
+https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-core-profile-tck-10.0.0-dist.zip, 476624b0967ca6976378071f965107963c401b24a71d0504f3945a48a52e754b
 - [x] Public URL of TCK Results Summary<br>
 https://github.com/jakartaredhat/wf-core-tck-runner/wiki/Jakarta-Core-Profile-10.0.0-TCK-Results
 - [x] Java runtime used to run the implementation<br>
@@ -33,7 +33,7 @@ Tests run: 50, Failures: 0, Errors: 0, Skipped: 0
 
 ### JAX-RS Summary
 
-Tests run: 2709, Failures: 0, Errors: 0, Skipped: 59
+Tests run: 2700, Failures: 0, Errors: 0, Skipped: 59
 
 ### CDI Lite TCK Summary
 
